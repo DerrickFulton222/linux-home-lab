@@ -54,7 +54,7 @@ I also used `mv` to rename a file:
 `mv commands.txt linux-commands.txt`
 
 ### rm
-Removes a file.
+Removes a file. Unlike moving a file, rm deletes it, so I should verify the filename and my current directory before using it.
 
 I practiced safely by creating a temporary file:
 
@@ -64,14 +64,15 @@ Then removing it:
 
 `rm delete-me.txt`
 
-## Troubleshooting
+## My Troubleshooting Process
 
-### Problem 1 - Permission Denied
+When I receive an error such as "No such file or directory":
 
-I tried creating a file while I was in `/home` and received a permission denied error.
-
-**What I learned:** `/home` is the system directory that contains users' home directories. My personal home directory is `/home/derrickispc234`.
-
+1. Run `pwd` to check my current location.
+2. Run `ls` to see the files and directories around me.
+3. Check the spelling of the filename.
+4. Check whether I am using the correct path.
+5. Read the error message before trying another command
 ---
 
 ### Problem 2 - No Such File or Directory
@@ -115,6 +116,13 @@ Today I learned how to:
 - Delete files
 - Troubleshoot basic Linux errors
 
-## Day 1 Status
+### Day 1 Reflection
+The biggest lesson I learned today is that Linux commands depend on my current location and the paths I provide.
 
+I also learned that small mistakes matter. For example, `notes.text` and `notes.txt` are different filenames.
+
+Instead of guessing when a command fails, I can use commands such as `pwd` and `ls` to investigate the problem.
+
+## Day 1 Status
 Completed Linux filesystem and file-management fundamentals.
+
