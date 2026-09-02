@@ -1,4 +1,4 @@
-# Day 1 - Linux Fundamentals
+# Week 1 - Linux Fundamentals
 
 ## Goal
 
@@ -116,7 +116,7 @@ Today I learned how to:
 - Delete files
 - Troubleshoot basic Linux errors
 
-### Day 1 Reflection
+### Week 1 Reflection
 The biggest lesson I learned today is that Linux commands depend on my current location and the paths I provide.
 
 I also learned that small mistakes matter. For example, `notes.text` and `notes.txt` are different filenames.
