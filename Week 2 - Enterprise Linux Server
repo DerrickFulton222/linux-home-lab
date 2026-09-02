@@ -1,0 +1,70 @@
+enterprise-linux-infrastructure/
+├── README.md
+├── notes/
+│   ├── systemd.md
+│   └── package-management.md
+├── troubleshooting/
+│   ├── apt-time-sync-error.md
+│   └── nginx-port-conflict.md
+├── screenshots/
+└── lessons-learned.md
+# APT Update Failure — Incorrect System Time
+
+## Problem
+
+While running:
+
+`sudo apt update`
+
+Ubuntu returned an error stating that repository release files
+were "not valid yet."
+
+## Investigation
+
+I checked the system date with:
+
+`date`
+
+I discovered that my Ubuntu virtual machine was showing
+September 1 while my host computer was on September 2.
+
+I then ran:
+
+`timedatectl`
+
+to inspect the system clock and time synchronization status.
+
+## Root Cause
+
+The Ubuntu VM's system clock was incorrect.
+
+## Solution
+
+I rebooted the Ubuntu virtual machine:
+
+`sudo reboot`
+
+After the reboot, I checked the date again:
+
+`date`
+
+The VM was now showing the correct date.
+
+## Verification
+
+I ran:
+
+`sudo apt update`
+
+again.
+
+This time the package information downloaded successfully
+without the previous "not valid yet" error.
+
+## What I Learned
+
+- Read error messages before trying random fixes.
+- Linux system time can affect package management.
+- `date` displays the current system date and time.
+- `timedatectl` provides information about system time and synchronization.
+- Always verify that a fix solved the original problem.
