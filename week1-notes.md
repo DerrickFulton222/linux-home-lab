@@ -123,6 +123,6 @@ I also learned that small mistakes matter. For example, `notes.text` and `notes.
 
 Instead of guessing when a command fails, I can use commands such as `pwd` and `ls` to investigate the problem.
 
-## Day 1 Status
+## Week 1 Status
 Completed Linux filesystem and file-management fundamentals.
 
